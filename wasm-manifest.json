@@ -1,0 +1,14 @@
+[
+  {"path": "/Engine/Config/StagedBuild_FinCrestDemo.ini", "url": "Engine/Config/StagedBuild_FinCrestDemo.ini", "size": 3, "sha1": "57218c316b6921e2cd61027a2387edc31a2d9471"},
+  {"path": "/Engine/Content/Renderer/TessellationTable.bin", "url": "Engine/Content/Renderer/TessellationTable.bin", "size": 259568, "sha1": "3a3402ca2d3531ab8352c818ea1181288bd78c72"},
+  {"path": "/Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin", "url": "Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin", "size": 839796, "sha1": "c3a9640f8a2dd6f8b4336ad2b691052cce3b4317", "tier": "deferred"},
+  {"path": "/FinCrestDemo/Content/Paks/FinCrestDemo-Wasm.pak", "url": "FinCrestDemo/Content/Paks/FinCrestDemo-Wasm.pak", "size": 9298536, "sha1": "1215bc0c5aea32e77b75c2c4285fbcd1abdc6b89"},
+  {"path": "/FinCrestDemo/Content/Paks/FinCrestDemo-Wasm.ucas", "url": "FinCrestDemo/Content/Paks/FinCrestDemo-Wasm.ucas", "size": 162022336, "sha1": "018f8be30d8ce4403d0ef2e7485a31827eb8d9a4"},
+  {"path": "/FinCrestDemo/Content/Paks/FinCrestDemo-Wasm.utoc", "url": "FinCrestDemo/Content/Paks/FinCrestDemo-Wasm.utoc", "size": 169718, "sha1": "2560f5cc8fa312630d877c1d048088e90a021a20"},
+  {"path": "/FinCrestDemo/Content/Paks/global.ucas", "url": "FinCrestDemo/Content/Paks/global.ucas", "size": 16, "sha1": "e129f27c5103bc5cc44bcdf0a15e160d445066ff"},
+  {"path": "/FinCrestDemo/Content/Paks/global.utoc", "url": "FinCrestDemo/Content/Paks/global.utoc", "size": 206, "sha1": "feefe947075479c18ecefc4229e5e36a5e043313"},
+  {"path": "/FinCrestDemo/Content/ShaderArchive-FinCrestDemo-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "url": "FinCrestDemo/Content/ShaderArchive-FinCrestDemo-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "size": 1788420, "sha1": "eefe00d7159f1837c4af54f5b5f4007e21161b34", "tier": "deferred"},
+  {"path": "/FinCrestDemo/Content/ShaderArchive-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "url": "FinCrestDemo/Content/ShaderArchive-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "size": 5614025, "sha1": "c54cd43e88849a9c41130030e191f0240fcff6aa", "tier": "deferred"},
+  {"path": "/FinCrestDemo/Content/ShaderTypeInfo-FinCrestDemo-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "url": "FinCrestDemo/Content/ShaderTypeInfo-FinCrestDemo-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "size": 7608, "sha1": "5c67f86b1ec93d01f474922289c76d7621d2435a", "tier": "deferred"},
+  {"path": "/FinCrestDemo/Content/ShaderTypeInfo-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "url": "FinCrestDemo/Content/ShaderTypeInfo-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "size": 23072, "sha1": "1d272fcbb9f1d6d015d9256da9779da7d4f97938", "tier": "deferred"}
+]
