@@ -147,7 +147,9 @@ let lateReleased = false;
 const releasedPage = (map) => released.has(map) && [...bound.values()].some((b) => b.map === map);
 // A page's late files: the untagged ones and its tier's (another tier's late file, such as its cold shader code, is never this
 // page's); with no tier, the untagged ones
-const pageLate = (map, tier) => [...map.entries()].filter(([, entry]) => isLate(entry) && (!entry.tier || entry.tier === tier));
+// (Reptaliens: pakchunk20 to 42 hold one creature each; they are fetched when somebody picks him, never ahead)
+const onPick = (url) => /pakchunk(2\d|3\d|4[0-2])[-_.a-z]/i.test(url);
+const pageLate = (map, tier) => [...map.entries()].filter(([url, entry]) => isLate(entry) && !onPick(url) && (!entry.tier || entry.tier === tier));
 // ISEC-11867: a message counts only from a client inside this worker's scope. Any page of the origin can reach this worker
 // (navigator.serviceWorker.getRegistration(<this folder>)) and post to it; one outside the scope must not bind a file list, release
 // or stop loads, or turn the cache off for the game running here. A browser gives every client message its source's URL

@@ -55,7 +55,7 @@
     var css = document.createElement('style');
     css.textContent =
       '.gc-audio{display:inline-flex;align-items:center;gap:8px;color:#e8efe6;font:500 13px "IBM Plex Sans","Segoe UI",system-ui,sans-serif}' +
-      '.gc-audio.corner{position:fixed;top:16px;right:16px;z-index:4;padding:6px 12px 6px 6px;border-radius:8px;background:rgba(12,16,18,.72)}' +
+      '.gc-audio.corner{position:fixed;bottom:16px;right:16px;z-index:4;padding:6px 12px 6px 6px;border-radius:8px;background:rgba(12,16,18,.72)}' +
       '.gc-audio .gc-mute{display:grid;place-items:center;width:36px;height:32px;padding:0;border:1px solid #2e3a42;border-radius:6px;background:#1c252b;color:inherit;cursor:pointer}' +
       '.gc-audio .gc-mute:hover{border-color:#c2c65a}.gc-audio .gc-mute:focus-visible,.gc-audio input:focus-visible{outline:2px solid #c2c65a;outline-offset:2px}' +
       '.gc-audio svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}' +
